@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulasi Petugas Pemeriksa LPS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=IBM+Plex+Mono:wght@500;600&family=Nunito:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/desk.css?v=4" />
+  <link rel="stylesheet" href="css/modals.css?v=3" />
+  <link rel="stylesheet" href="css/responsive.css?v=3" />
+</head>
+<body>
+  <div id="home-screen" class="active" title="Klik di mana saja untuk mulai">
+    <img src="img/homescreen.png" alt="Homescreen" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+    <div class="home-fallback" style="display:none;">
+      <h1>Petugas Pemeriksa LPS</h1>
+      <p>Klik di mana saja untuk memulai</p>
+    </div>
+  </div>
+
+  <header id="cubicle-wall">
+    <div class="wall-item" id="boss-sticky">
+      <span id="memo-tag" class="memo-tag">MEMO HARI INI</span>
+      <strong id="memo-title">MEMO PIMPINAN:</strong>
+      <span id="sticky-text">Memuat memo...</span>
+    </div>
+    <div id="status-badges">
+      <div class="badge-box">Nasabah: <span id="badge-done">0/0</span></div>
+      <div class="badge-box">Komisi: <span id="badge-comm">Rp0</span></div>
+      <div class="badge-box">Savings: <span id="badge-savings">Rp0</span></div>
+      <div class="badge-box sp">SP: <span id="badge-sp">0</span></div>
+      <div id="calendar-widget">
+        <div class="day-label">HARI</div>
+        <div class="day-num">01</div>
+      </div>
+    </div>
+  </header>
+
+  <main id="workspace">
+    <aside id="left-panel">
+      <button id="btn-open-sop" class="side-btn sop-blink" type="button">BUKU SOP LPS</button>
+      <button id="btn-open-newspaper" class="side-btn" type="button" style="background-color:#455a64;">Koran &amp; Tutorial</button>
+      <div class="panel-title">Daftar Nasabah</div>
+      <div id="folder-list"></div>
+    </aside>
+
+    <section id="center-panel">
+      <div id="document-sheet"></div>
+      <div id="sheet-controls">
+        <button id="btn-approve" class="stamp-button" type="button">DISETUJUI</button>
+        <button id="btn-decline" class="stamp-button" type="button">DITOLAK</button>
+        <div class="payout-box">
+          <input id="payout-input" type="text" inputmode="numeric" placeholder="Nominal cair (Rp)" />
+          <button id="btn-fill-full" class="mini-btn" type="button">Isi Penuh</button>
+        </div>
+      </div>
+    </section>
+
+    <aside id="right-panel">
+      <div class="desk-tool-card">
+        <div class="tool-title"><span>CRT Terminal</span><span>SCV</span></div>
+        <div id="crt-screen">
+          <div id="crt-log">&gt; Siap memeriksa catatan SCV nasabah...</div>
+          <button id="btn-check-crt" class="crt-btn" type="button">CEK SCV</button>
+        </div>
+      </div>
+
+      <div class="desk-tool-card">
+        <div class="tool-title"><span>Telepon Cabang</span><span>EXT</span></div>
+        <div id="phone-box">
+          <div id="phone-display">Gagang telepon masih di tempatnya.</div>
+          <button id="btn-call-branch" class="phone-btn" type="button">TELEPON CABANG</button>
+        </div>
+      </div>
+
+      <div class="desk-tool-card">
+        <div class="tool-title"><span>Kalkulator</span><span>ID</span></div>
+        <div id="calculator">
+          <div id="calc-screen">0</div>
+          <div class="calc-keys">
+            <button class="calc-key clear" type="button" data-val="C">C</button>
+            <button class="calc-key" type="button" data-val="BACK">⌫</button>
+            <button class="calc-key op" type="button" data-val="/">/</button>
+            <button class="calc-key op" type="button" data-val="*">*</button>
+
+            <button class="calc-key" type="button" data-val="7">7</button>
+            <button class="calc-key" type="button" data-val="8">8</button>
+            <button class="calc-key" type="button" data-val="9">9</button>
+            <button class="calc-key op" type="button" data-val="-">-</button>
+
+            <button class="calc-key" type="button" data-val="4">4</button>
+            <button class="calc-key" type="button" data-val="5">5</button>
+            <button class="calc-key" type="button" data-val="6">6</button>
+            <button class="calc-key op" type="button" data-val="+">+</button>
+
+            <button class="calc-key" type="button" data-val="1">1</button>
+            <button class="calc-key" type="button" data-val="2">2</button>
+            <button class="calc-key" type="button" data-val="3">3</button>
+            <button class="calc-key eq op" type="button" data-val="=">=</button>
+
+            <button class="calc-key zero" type="button" data-val="0">0</button>
+            <button class="calc-key" type="button" data-val="00">00</button>
+            <button class="calc-key" type="button" data-val="000">000</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer id="cash-bar-container">
+    <div class="meter-labels">
+      <div>Plafon Nasabah: <span id="plafon-text">Rp0 / Maks Rp2.000.000.000</span></div>
+      <div>Reset otomatis tiap pindah nasabah.</div>
+    </div>
+    <div id="meter-track"><div id="meter-fill"></div></div>
+    <button id="btn-next-day" type="button">SELESAI HARI</button>
+  </footer>
+
+  <!-- NEWSPAPER MODAL -->
+  <div class="modal-overlay" id="modal-newspaper">
+    <div class="newspaper-box" id="newspaper-box" style="position: relative;">
+      <div class="newspaper-header">
+        <h1 id="news-main-header">WARTA PENJAMINAN</h1>
+        <div class="newspaper-date">
+          <span id="news-edition">EDISI PAGI</span>
+          <span id="news-section-tag">HARIAN EKONOMI &amp; LIKUIDASI LPS</span>
+        </div>
+      </div>
+
+      <!-- HALAMAN 1: BERITA HARIAN -->
+      <div id="news-page-1" class="news-page">
+        <div class="news-articles" id="news-container"></div>
+      </div>
+
+      <!-- HALAMAN 2: PANDUAN BAGIAN 1 -->
+      <div id="news-page-2" class="news-page" style="display: none;">
+        <div class="tutorial-grid">
+          <div class="tutorial-col">
+            <div class="tutorial-img-placeholder">
+              <img src="img/tutorial-1.png" alt="Panduan 1">
+            </div>
+            <div class="tutorial-text">
+              <h4>PANDUAN 1: ANALISIS DASAR</h4>
+              <p>SOP menjadi dasar wajib saat memeriksa berkas klaim. MEMO harian dari Kepala Tim menambah kriteria persetujuan.</p>
+            </div>
+          </div>
+          <div class="tutorial-col">
+            <div class="tutorial-img-placeholder">
+              <img src="img/tutorial-2.png" alt="Panduan 2">
+            </div>
+            <div class="tutorial-text">
+              <h4>PANDUAN 2: INSPEKSI DOKUMEN</h4>
+              <p>Pilih map nasabah di panel kiri, lalu periksa tab Identitas dan setiap produk simpanan sebelum memberi stempel.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HALAMAN 3: PANDUAN BAGIAN 2 -->
+      <div id="news-page-3" class="news-page" style="display: none;">
+        <div class="tutorial-grid">
+          <div class="tutorial-col">
+            <div class="tutorial-img-placeholder">
+              <img src="img/tutorial-3.png" alt="Panduan 3">
+            </div>
+            <div class="tutorial-text">
+              <h4>PANDUAN 3: VERIFIKASI CRT &amp; TELEPON</h4>
+              <p>Cek catatan SCV di CRT dan hubungi kantor cabang bila diperlukan untuk memastikan keabsahan data nasabah.</p>
+            </div>
+          </div>
+          <div class="tutorial-col">
+            <div class="tutorial-img-placeholder">
+              <img src="img/tutorial-4.png" alt="Panduan 4">
+            </div>
+            <div class="tutorial-text">
+              <h4>PANDUAN 4: BUNGA &amp; PLAFON</h4>
+              <p>Pastikan bunga simpanan tidak melebihi batas penjaminan LPS dan total pencairan per nasabah tidak melewati plafon.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HALAMAN 4: PANDUAN BAGIAN 3 -->
+      <div id="news-page-4" class="news-page" style="display: none;">
+        <div class="tutorial-grid">
+          <div class="tutorial-col">
+            <div class="tutorial-img-placeholder">
+              <img src="img/tutorial-5.png" alt="Panduan 5">
+            </div>
+            <div class="tutorial-text">
+              <h4>PANDUAN 5: NOMINAL PENCAIRAN</h4>
+              <p>Isi nominal pencairan sesuai ketentuan SOP saat menyetujui klaim; gunakan tombol Isi Penuh bila memang dibayar penuh.</p>
+            </div>
+          </div>
+          <div class="tutorial-col">
+            <div class="tutorial-img-placeholder">
+              <img src="img/tutorial-6.png" alt="Panduan 6">
+            </div>
+            <div class="tutorial-text">
+              <h4>PANDUAN 6: AUDIT &amp; BIAYA HIDUP</h4>
+              <p>Di akhir hari, komisi dihitung dari lembar yang tepat, lalu dipotong Living Expenses untuk menentukan Savings.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- NAVIGASI KORAN -->
+      <div class="newspaper-nav" id="newspaper-nav-bar">
+        <button type="button" class="news-nav-btn" id="btn-news-prev">◀ Sebelumnya</button>
+        <span id="news-page-indicator" style="font-size: 11px; font-weight: bold; color: #3e2723;">Halaman 1/4</span>
+        <button type="button" class="news-nav-btn" id="btn-news-next">Berikutnya ▶</button>
+      </div>
+
+      <button type="button" class="modal-close-btn" id="btn-close-morning">TUTUP KORAN</button>
+    </div>
+  </div>
+  
+  <!-- MODAL BUKU SOP -->
+  <div id="modal-sop" class="modal-overlay">
+    <div class="handbook-box">
+      <h2 class="handbook-title">Buku SOP Penjaminan LPS</h2>
+      <div id="sop-list"></div>
+      <div class="sop-rule-item"><strong><span class="sop-day-badge">UMUM</span>SP (Surat Peringatan)</strong>Setiap kesalahan stempel atau nominal pencairan menambah +1 SP.</div>
+      <button id="btn-close-sop" class="modal-close-btn" type="button">TUTUP</button>
+    </div>
+  </div>
+
+  <!-- END DAY / EVAL BOX -->
+  <div id="modal-eval" class="modal-overlay">
+    <div class="eval-box" id="eval-box">
+      <h2 id="eval-title" class="eval-header">EVALUASI HARIAN</h2>
+      <div id="eval-body"></div>
+      <button id="btn-continue-eval" class="modal-close-btn" type="button">LANJUT KE CERITA MALAM</button>
+    </div>
+  </div>
+
+  <!-- NIGHT STORY BOX -->
+  <div id="modal-night" class="modal-overlay">
+    <div class="night-box" id="night-box">
+      <div class="img-container-16-9">
+        <img id="night-image" src="img/image1a.png" alt="Night Story Illustration" />
+      </div>
+      <div class="story-text" id="night-story-desc"></div>
+      <button id="btn-night-next" class="modal-close-btn" type="button" style="margin-top:12px;">NEXT</button>
+    </div>
+  </div>
+
+  <!-- END GAME / ENDING BOX -->
+  <div id="modal-final-ending" class="modal-overlay">
+    <div class="ending-box">
+      <div id="final-ending-badge" class="ending-badge good">ENDING</div>
+      <h2 id="final-ending-headline" class="ending-title"></h2>
+      <p id="final-ending-body" class="ending-desc"></p>
+      <p id="final-ending-sp" style="font-family:var(--font-mono); font-weight:700; margin-bottom:12px;"></p>
+      <div id="endings-tracker-container">
+        <div id="endings-tracker-header">KOLEKSI ENDING (0/4)</div>
+        <div id="endings-tracker-list"></div>
+      </div>
+      <button id="btn-restart-game" class="modal-close-btn" type="button">MAIN LAGI</button>
+    </div>
+  </div>
+
+  <script src="js/data.js?v=8"></script>
+  <script src="js/app.js?v=8"></script>
+</body>
+</html>
