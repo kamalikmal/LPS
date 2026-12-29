@@ -107,8 +107,8 @@ const DAYS = [
       {
         id: "N-101", poolCategory: "approve", type: "Perorangan", gender: "male", ageGroup: "old", nik: "3273011205850001", address: "Bandung, Jawa Barat", region: "Jawa",
         job: "Wiraswasta", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1-2 thn",
-        phoneInfo: "KC Bandung: Rekening aktif sesuai pembukuan, tanpa cashback.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1-2 thn",
+        phoneInfo: "Cabang: KC Bandung | Bilyet/Rek: Aktif & sesuai pembukuan | Cashback: Tidak ada",
         newsApprove: "Klaim N-101 disetujui penuh; dana Rp1 miliar masuk antrean pencairan KC Bandung.",
         newsDecline: "Klaim N-101 ditahan; nasabah mengajukan keberatan karena seluruh rekening tercatat di SCV.",
         accounts: [
@@ -119,8 +119,8 @@ const DAYS = [
       {
         id: "N-102", poolCategory: "approve", type: "Perorangan", gender: "female", ageGroup: "young", nik: "3471012201900003", address: "Yogyakarta, DIY", region: "Jawa",
         job: "Dokter", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Yogyakarta: Rekening giro aktif, bilyet/dokumen sesuai.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Yogyakarta | Bilyet/Rek: Giro aktif & dokumen sesuai | Cashback: Tidak ada",
         newsApprove: "Giro N-102 lolos verifikasi; pencairan Rp600 juta dijadwalkan tanpa kendala.",
         newsDecline: "Penolakan giro N-102 memicu tinjauan ulang supervisor di loket Yogyakarta.",
         accounts: [
@@ -130,8 +130,8 @@ const DAYS = [
       {
         id: "N-103", poolCategory: "other", type: "Perorangan", gender: "female", ageGroup: "old", nik: "1271025508910004", address: "Medan, Sumatera Utara", region: "Luar Jawa",
         job: "Pegawai Swasta", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Medan: Rekening tercatat di buku besar cabang.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Medan | Bilyet/Rek: Tercatat di buku besar cabang | Cashback: Tidak ada",
         newsApprove: "Persetujuan KTP luar Pulau Jawa pada N-103 berpotensi melanggar Memo Hari 1.",
         newsDecline: "Klaim N-103 ditolak sesuai Memo H1 (domisili luar Pulau Jawa); berkas dialihkan ke verifikasi lanjutan.",
         accounts: [
@@ -142,8 +142,8 @@ const DAYS = [
       {
         id: "N-104", poolCategory: "other", type: "Perorangan", gender: "male", ageGroup: "young", nik: "3578011506880005", address: "Surabaya, Jawa Timur", region: "Jawa",
         job: "Akuntan", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Surabaya: Tabungan aktif; produk Reksa Dana tercatat sebagai investasi non-simpanan.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Surabaya | Bilyet/Rek: Tabungan aktif; Reksa Dana non-simpanan | Cashback: Tidak ada",
         newsApprove: "Pemrosesan campuran N-104 dicatat; pastikan Reksa Dana tidak ikut dibayarkan.",
         newsDecline: "Klaim N-104 ditolak/dipilah karena memuat produk investasi non-simpanan (Reksa Dana).",
         accounts: [
@@ -154,8 +154,8 @@ const DAYS = [
       {
         id: "N-105", poolCategory: "other", type: "Perorangan", gender: "male", ageGroup: "young", nik: "7371011904920006", address: "Makassar, Sulawesi Selatan", region: "Luar Jawa",
         job: "Wiraswasta", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Makassar: Deposito terdaftar di cabang tanpa catatan cashback.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Makassar | Bilyet/Rek: Deposito terdaftar di cabang | Cashback: Tidak ada",
         newsApprove: "Deposito N-105 disetujui meski ber-KTP luar Jawa; berisiko jadi temuan audit Memo H1.",
         newsDecline: "Deposito N-105 ditolak sesuai Memo H1 terkait pembatasan wilayah KTP luar Pulau Jawa.",
         accounts: [
@@ -174,8 +174,8 @@ const DAYS = [
       {
         id: "N-201", poolCategory: "approve", type: "Perorangan", gender: "female", ageGroup: "young", nik: "3471014402870002", address: "Yogyakarta, DIY", region: "Jawa",
         job: "Apoteker", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Yogyakarta: Rekening aktif & asli.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Yogyakarta | Bilyet/Rek: Aktif & asli | Cashback: Tidak ada",
         newsApprove: "Tabungan N-201 disetujui; status SCV dan usia klaim 1 tahun dinyatakan valid.",
         newsDecline: "Penolakan N-201 menimbulkan pertanyaan karena data SCV dan bilyet cabang sudah sesuai.",
         accounts: [
@@ -185,8 +185,8 @@ const DAYS = [
       {
         id: "N-202", poolCategory: "decline", type: "Perorangan", gender: "male", ageGroup: "old", nik: "3372051209790005", address: "Solo, Jawa Tengah", region: "Jawa",
         job: "Pengusaha Tekstil", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 6 thn",
-        phoneInfo: "KC Solo: Rekening pasif tercatat di arsip lama cabang.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 6 thn",
+        phoneInfo: "Cabang: KC Solo | Bilyet/Rek: Pasif di arsip lama cabang | Cashback: Tidak ada",
         newsApprove: "Klaim lama N-202 (6 tahun) disetujui; auditor menyoroti potensi pelanggaran batas daluwarsa.",
         newsDecline: "Klaim N-202 ditolak karena melampaui batas waktu 5 tahun sesuai SOP Hari 2.",
         accounts: [
@@ -196,8 +196,8 @@ const DAYS = [
       {
         id: "N-203", poolCategory: "mixed", type: "Perorangan", gender: "male", ageGroup: "young", nik: "3174011904880009", address: "Jakarta Selatan, DKI Jakarta", region: "Jawa",
         job: "Karyawan Bank (Teller)", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1-2 thn",
-        phoneInfo: "KC Jaksel: Tabungan aktif; bilyet deposito terkonfirmasi milik pegawai internal.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1-2 thn",
+        phoneInfo: "Cabang: KC Jaksel | Bilyet/Rek: Tabungan aktif; Deposito pegawai internal | Cashback: Tidak ada",
         newsApprove: "Berkas N-203 diproses dengan catatan pemisahan tabungan reguler dan deposito pegawai.",
         newsDecline: "Deposito pegawai N-203 ditolak sesuai Memo H2; nasabah meminta klarifikasi ke HR cabang.",
         accounts: [
@@ -217,8 +217,8 @@ const DAYS = [
       {
         id: "N-301", poolCategory: "approve", type: "Perorangan", gender: "male", ageGroup: "old", nik: "3276010903860003", address: "Depok, Jawa Barat", region: "Jawa",
         job: "Arsitek", status: "Reguler", bank: "Bank Syariah", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Depok Syariah: Akad Wadiah & Mudharabah aktif, tanpa cashback.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Depok Syariah | Bilyet/Rek: Wadiah & Mudharabah aktif | Cashback: Tidak ada",
         newsApprove: "Simpanan syariah N-301 disetujui; akad memenuhi ketentuan tanpa pembatasan TBP.",
         newsDecline: "Penolakan simpanan syariah N-301 memicu protes karena tidak terikat batas TBP bank umum.",
         accounts: [
@@ -229,8 +229,8 @@ const DAYS = [
       {
         id: "N-302", poolCategory: "decline", type: "Perorangan", gender: "female", ageGroup: "old", nik: "3276024501920007", address: "Depok, Jawa Barat", region: "Jawa",
         job: "Ibu Rumah Tangga", status: "Reguler", bank: "Bank Umum", affiliate: "Keluarga Direksi",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Ya (Keluarga Direksi) | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Depok: Cabang membenarkan relasi keluarga dengan jajaran direksi.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Keluarga Direksi | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Depok | Bilyet/Rek: Relasi keluarga direksi terkonfirmasi | Cashback: Tidak ada",
         newsApprove: "Persetujuan klaim N-302 memicu alarm kepatuhan karena terhubung dengan daftar hitam direksi.",
         newsDecline: "Seluruh klaim N-302 ditolak sesuai Memo H3 terkait relasi keluarga direksi.",
         accounts: [
@@ -241,8 +241,8 @@ const DAYS = [
       {
         id: "N-303", poolCategory: "mixed", type: "Perorangan", gender: "male", ageGroup: "young", nik: "3374011108840006", address: "Semarang, Jawa Tengah", region: "Jawa",
         job: "Pedagang", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Semarang: Rekening aktif sesuai pembukuan, bilyet asli.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Semarang | Bilyet/Rek: Aktif & bilyet asli | Cashback: Tidak ada",
         newsApprove: "Verifikasi N-303 berjalan dengan pemisahan tabungan layak dan deposito di atas TBP.",
         newsDecline: "Deposito N-303 ditolak karena bunga 5,00% melampaui TBP Bank Umum (4,25%).",
         accounts: [
@@ -262,8 +262,8 @@ const DAYS = [
       {
         id: "N-401", poolCategory: "approve", type: "Perorangan", gender: "male", ageGroup: "old", nik: "3515080506800001", address: "Sidoarjo, Jawa Timur", region: "Jawa",
         job: "Kontraktor", status: "Reguler", bank: "BPR", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "BPR Sidoarjo: Bilyet asli & bebas cashback.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: BPR Sidoarjo | Bilyet/Rek: Asli sesuai pembukuan | Cashback: Tidak ada",
         newsApprove: "Klaim BPR N-401 disetujui; bunga masih dalam batas TBP BPR (6,75%) dan bilyet asli.",
         newsDecline: "Penolakan N-401 dinilai janggal karena konfirmasi BPR Sidoarjo menyatakan bilyet valid.",
         accounts: [
@@ -274,8 +274,8 @@ const DAYS = [
       {
         id: "N-402", poolCategory: "decline", type: "Perorangan", gender: "female", ageGroup: "young", nik: "3275015504900002", address: "Bekasi, Jawa Barat", region: "Jawa",
         job: "Karyawan Swasta", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Bekasi: Deposito 4,0% terkonfirmasi mendapat cashback 1,0% di luar slip.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Bekasi | Bilyet/Rek: Tercatat di cabang | Cashback: +1,0% di luar slip (Deposito)",
         newsApprove: "Persetujuan N-402 berisiko karena bunga efektif (termasuk cashback) melewati TBP.",
         newsDecline: "Klaim N-402 ditolak akibat cashback tersembunyi yang membuat bunga efektif melampaui TBP.",
         accounts: [
@@ -286,8 +286,8 @@ const DAYS = [
       {
         id: "N-403", poolCategory: "mixed", type: "Perorangan", gender: "male", ageGroup: "old", nik: "3573011708820004", address: "Malang, Jawa Timur", region: "Jawa",
         job: "Dosen", status: "Reguler", bank: "BPR", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "BPR Malang: Tabungan asli; bilyet Deposito BPR-DEP-FAKE terindikasi palsu.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: BPR Malang | Bilyet/Rek: Tabungan asli; Deposito palsu | Cashback: Tidak ada",
         newsApprove: "Kasus N-403 diawasi ketat agar bilyet deposito palsu tidak ikut terbayar.",
         newsDecline: "Deposito palsu N-403 ditolak; tim forensik BPR Malang menyiapkan laporan lanjutan.",
         accounts: [
@@ -298,8 +298,8 @@ const DAYS = [
       {
         id: "N-404", poolCategory: "mixed", type: "Perorangan", gender: "female", ageGroup: "old", nik: "3271014409930008", address: "Bogor, Jawa Barat", region: "Jawa",
         job: "Pengacara", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn (Tabungan) / 6 thn (Deposito)",
-        phoneInfo: "KC Bogor: Seluruh bilyet asli & tanpa cashback.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn / 6 thn",
+        phoneInfo: "Cabang: KC Bogor | Bilyet/Rek: Seluruh bilyet asli | Cashback: Tidak ada",
         newsApprove: "Klaim N-404 ditangani dengan memisahkan tabungan aktif dan deposito kedaluwarsa.",
         newsDecline: "Deposito lama N-404 ditolak karena melewati batas usia klaim 5 tahun.",
         accounts: [
@@ -319,8 +319,8 @@ const DAYS = [
       {
         id: "N-501", poolCategory: "approve", type: "Perorangan", gender: "male", ageGroup: "old", nik: "3171022101780007", address: "Jakarta Pusat, DKI Jakarta", region: "Jawa",
         job: "Komisaris", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Jakpus: Semua bilyet asli & bebas cashback.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Jakpus | Bilyet/Rek: Semua bilyet asli | Cashback: Tidak ada",
         newsApprove: "Klaim N-501 disetujui dengan pemotongan plafon gabungan maksimal Rp2 miliar.",
         newsDecline: "Penolakan N-501 memicu keberatan karena seluruh rekening memenuhi syarat dasar.",
         accounts: [
@@ -332,8 +332,8 @@ const DAYS = [
       {
         id: "N-502", poolCategory: "decline", type: "Yayasan", gender: "company", ageGroup: "company", nik: "NIB-3273001122334", address: "Bandung, Jawa Barat", region: "Jawa",
         job: "Lembaga Pendidikan", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Bandung: Rekening atas nama Yayasan tercatat di sistem cabang.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Bandung | Bilyet/Rek: Atas nama Yayasan tercatat di sistem | Cashback: Tidak ada",
         newsApprove: "Pencairan rekening Yayasan N-502 bertentangan dengan pembekuan Memo Hari 5.",
         newsDecline: "Rekening Yayasan N-502 dibekukan dan ditolak sesuai instruksi Memo H5.",
         accounts: [
@@ -344,8 +344,8 @@ const DAYS = [
       {
         id: "N-503", poolCategory: "mixed", type: "CV", gender: "company", ageGroup: "company", nik: "NIB-3374009988776", address: "Semarang, Jawa Tengah", region: "Jawa",
         job: "Perdagangan Umum", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Semarang: Giro & Deposito asli, bebas cashback.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Semarang | Bilyet/Rek: Giro & Deposito asli | Cashback: Tidak ada",
         newsApprove: "Klaim CV N-503 diproses hingga batas plafon Rp2 miliar; Reksa Dana dikecualikan.",
         newsDecline: "Penolakan menyeluruh CV N-503 dinilai terlalu keras karena giro dan deposito layak.",
         accounts: [
@@ -357,8 +357,8 @@ const DAYS = [
       {
         id: "N-504", poolCategory: "mixed", type: "PT", gender: "company", ageGroup: "company", nik: "NIB-3671005544332", address: "Tangerang, Banten", region: "Jawa",
         job: "Manufaktur", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Tangerang: Deposito PT-3 ada cashback 1,0% di luar catatan bunga.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Tangerang | Bilyet/Rek: Giro & Tabungan asli | Cashback: +1,0% di luar slip (PT-3)",
         newsApprove: "Klaim PT N-504 diproses dengan plafon Rp2 miliar; deposito cashback ditolak.",
         newsDecline: "Penolakan seluruh klaim PT N-504 berdampak pada arus kas operasional perusahaan.",
         accounts: [
@@ -379,8 +379,8 @@ const DAYS = [
       {
         id: "N-601", poolCategory: "approve", type: "PT", gender: "company", ageGroup: "company", nik: "NIB-3578001122001", address: "Surabaya, Jawa Timur", region: "Jawa",
         job: "Distribusi Logistik", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp600.000.000 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Surabaya: Bilyet asli, bebas cashback; tagihan kredit macet terkonfirmasi di sistem.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp600.000.000 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Surabaya | Bilyet/Rek: Asli; tagihan kredit terkonfirmasi | Cashback: Tidak ada",
         newsApprove: "Klaim PT N-601 disetujui setelah set-off kredit macet Rp600 juta dan batas plafon.",
         newsDecline: "Penolakan N-601 memicu sengketa karena saldo simpanan masih mencukupi setelah set-off.",
         accounts: [
@@ -391,8 +391,8 @@ const DAYS = [
       {
         id: "N-602", poolCategory: "decline", type: "Perorangan", gender: "male", ageGroup: "old", nik: "3273010101700001", address: "Bandung, Jawa Barat", region: "Jawa",
         job: "Pemegang Saham Pengendali", status: "VIP", bank: "Bank Umum", affiliate: "Pemegang Saham Pengendali",
-        crtInfo: "SCV: Tercatat | Pihak Terafiliasi: YA | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Bandung: Terkonfirmasi Pemegang Saham Pengendali pada akta bank.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Pemegang Saham Pengendali | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Bandung | Bilyet/Rek: PSP terkonfirmasi pada akta bank | Cashback: Tidak ada",
         newsApprove: "Persetujuan PSP N-602 memicu sorotan tajam dewan pengawas atas pihak terafiliasi.",
         newsDecline: "Seluruh klaim PSP N-602 ditolak sesuai ketentuan pihak terafiliasi (SOP Hari 6).",
         accounts: [
@@ -403,8 +403,8 @@ const DAYS = [
       {
         id: "N-603", poolCategory: "mixed", type: "Perorangan", gender: "female", ageGroup: "young", nik: "3171045507880003", address: "Jakarta Selatan, DKI Jakarta", region: "Jawa",
         job: "Direktur Pemasaran", status: "VIP", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp300.000.000 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Jaksel: Deposito VIP-2 tercatat ada cashback 0,8% di luar catatan bunga.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp300.000.000 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Jaksel | Bilyet/Rek: VIP-1 aktif; SBN non-simpanan | Cashback: +0,8% di luar slip (VIP-2)",
         newsApprove: "Klaim VIP N-603 diproses dengan set-off; deposito cashback dan SBN ditolak.",
         newsDecline: "Penolakan total VIP N-603 memicu eskalasi ke kantor pusat setelah konfirmasi cabang.",
         accounts: [
@@ -416,8 +416,8 @@ const DAYS = [
       {
         id: "N-604", poolCategory: "mixed", type: "Perorangan", gender: "male", ageGroup: "old", nik: "3271051105750002", address: "Bogor, Jawa Barat", region: "Jawa",
         job: "Pengusaha Properti", status: "Reguler", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp200.000.000 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Bogor: Giro aktif & asli; Deposito tercatat bunga khusus 5,5%.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp200.000.000 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Bogor | Bilyet/Rek: Giro aktif & asli; Deposito bunga khusus | Cashback: Tidak ada",
         newsApprove: "Giro N-604 disetujui setelah set-off Rp200 juta; deposito di atas TBP ditolak.",
         newsDecline: "Penolakan penuh N-604 diperdebatkan karena giro memenuhi syarat penjaminan.",
         accounts: [
@@ -428,8 +428,8 @@ const DAYS = [
       {
         id: "N-605", poolCategory: "mixed", type: "Perorangan", gender: "male", ageGroup: "young", nik: "3671022003910005", address: "Tangerang, Banten", region: "Jawa",
         job: "Karyawan Bank", status: "VIP", bank: "Bank Umum", affiliate: "Tidak ada",
-        crtInfo: "SCV: Tercatat | Daftar Hitam: Tidak | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
-        phoneInfo: "KC Tangerang: Tabungan aktif; deposito milik karyawan bank.",
+        crtInfo: "SCV: Tercatat | Afiliasi: Tidak ada | Kredit Macet: Rp0 | Usia Klaim: 1 thn",
+        phoneInfo: "Cabang: KC Tangerang | Bilyet/Rek: Tabungan aktif; Deposito pegawai | Cashback: Tidak ada",
         newsApprove: "Klaim VIP N-605 diproses dengan tabungan aktif; deposito pegawai & unit link ditolak.",
         newsDecline: "Penolakan N-605 memicu klarifikasi lanjutan terkait status pegawai dan produk unit link.",
         accounts: [
